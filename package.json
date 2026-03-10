@@ -1,4 +1,10 @@
 {
+  "scripts": {
+    "dev": "npm --prefix lottery_Number_Generator run dev",
+    "build": "npm --prefix lottery_Number_Generator run build",
+    "preview": "npm --prefix lottery_Number_Generator run preview",
+    "lint": "npm --prefix lottery_Number_Generator run lint"
+  },
   "dependencies": {
     "vite": "^7.3.1"
   }
